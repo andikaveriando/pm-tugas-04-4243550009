@@ -8,7 +8,7 @@
 ---
 
 ## Diagram Kelas
-
+'''text
 Kendaraan (abstract)
  ├── Motor
  ├── Mobil
