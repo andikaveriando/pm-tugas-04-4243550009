@@ -8,7 +8,7 @@
 ---
 
 ## Diagram Kelas
-'''text
+```
 Kendaraan (abstract)
  ├── Motor
  ├── Mobil
@@ -22,7 +22,7 @@ Parkiran
  └── kejadian (Stream<String> via StreamController.broadcast())
 
 ParkirPenuh (implements Exception)
-
+```
 ---
 
 ## Tangkapan Layar Sesi Program
